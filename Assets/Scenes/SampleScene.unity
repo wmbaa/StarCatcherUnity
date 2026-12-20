@@ -517,6 +517,70 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1330555530
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1330555532}
+  - component: {fileID: 1330555531}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1330555531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1330555530}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 198f4bc397ae3cc4b88f16c2e330e56b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  duration: 60
+  playerSpeed: 9.5
+  spawnEvery: 0.6
+  meteorChance: 0.24
+  starScore: 10
+  baseFallSpeed: 2.9
+  fallAcceleration: 0.045
+  fallRandom: 1.45
+  starPrefab: {fileID: 6327293816710422204, guid: 710ab94504c2d8b428fc63c3b7b9fa08, type: 3}
+  meteorPrefab: {fileID: 7680369713879584245, guid: 8fffebbb8ec076341a702e12b0791b82, type: 3}
+  spawnHalfWidth: 8.3
+  spawnY: 5.6
+  scoreText: {fileID: 0}
+  livesText: {fileID: 0}
+  timeText: {fileID: 0}
+  statusText: {fileID: 0}
+  startButtonLabel: {fileID: 0}
+  messagePanel: {fileID: 0}
+  messageTitle: {fileID: 0}
+  messageBody: {fileID: 0}
+--- !u!4 &1330555532
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1330555530}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -524,3 +588,4 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 619394802}
   - {fileID: 507371095}
+  - {fileID: 1330555532}
