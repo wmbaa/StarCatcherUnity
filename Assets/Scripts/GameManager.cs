@@ -5,6 +5,8 @@ using TMPro;
 // Pengganti CONFIG + startGame/step/endGame di game.js
 public class GameManager : MonoBehaviour
 {
+    public GameObject startButton;
+
     public static GameManager Instance { get; private set; }
 
     [Header("CONFIG (sama dengan game.js)")]
@@ -105,6 +107,8 @@ public class GameManager : MonoBehaviour
     // Dipasang di tombol Mulai (Button > OnClick)
     public void StartGame()
     {
+        startButton.SetActive(false);
+        startButton.SetActive(true);
         foreach (FallingItem item in FindObjectsByType<FallingItem>(FindObjectsSortMode.None))
             Destroy(item.gameObject);
 
